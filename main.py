@@ -15,8 +15,8 @@ import os
 
 LINE = (
     "Two stars: my human traded sunlight for spreadsheets, "
-    "pays rent on a windowsill I already owned, "
-    "and calls my 3 a.m. zoomies a problem."
+    "pays rent on a windowsill I already own, "
+    "and complained about my 3 a.m. zoomies \u2014 to me, the landlord."
 )
 
 
