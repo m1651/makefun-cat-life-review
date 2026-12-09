@@ -13,7 +13,7 @@ python3 main.py
 ```
 
 This writes the single review line to `/output/entry.txt` (no trailing
-newline). The line is 140 characters, within the 1–199 character gate.
+newline). The line is 156 characters, within the 1–199 character gate.
 
 [![make.fun bounty](https://make.fun/badge/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70.svg)](https://make.fun/bounty/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70)
 [![rank](https://make.fun/badge/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70/m1651/makefun-cat-life-review/rank.svg)](https://make.fun/bounty/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-cat-s-one-line-review-of-your-life-101bca70)
